@@ -19,3 +19,8 @@ To add a page, add a section, a nav link with a matching `data-route`, and add t
 - Content: edit the text in `index.html`.
 - Photos: replace the files in `assets/` and keep the names, or update the `src` paths.
 - Fonts (Poppins, Inter) load from Google Fonts, so the first load needs internet.
+
+## Deployment
+GitHub Actions deploys the site to GitHub Pages whenever changes are pushed to `master`.
+In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+The deployment URL is shown in the workflow run and the repository's Pages settings.
